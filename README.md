@@ -4,7 +4,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 ## Structure
 
-Each day has its own directory, so the first puzzle is in `1/`, the second in `2/`, and so on, and so on, and so on.
+Each day has its own directory, so the first puzzle is in `01/`, the second in `02/`, and so on, and so on, and so on.
 
 Every directory also contains a `README.md` where I reflect on that day's puzzle.
 
